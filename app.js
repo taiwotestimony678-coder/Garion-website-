@@ -1,4 +1,4 @@
-// app.js
+
 
 // Smooth reveal animation
 const observer = new IntersectionObserver((entries) => {
